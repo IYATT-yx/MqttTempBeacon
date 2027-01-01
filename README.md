@@ -19,7 +19,10 @@ DS18B20 DQ -> 4.7KΩ 电阻 -> ESP32 3V3
 可以并接多个 DS18B20，只需要接一个 4.7kΩ 的电阻，我这里就是测试就是接了 2 个。  
 我自己用就接得很粗鄙，DS18B20 插杜邦线母座里，用透明胶带固定一下。  
 2 个 DS18B20 并在一起插到一块小面包板上，再统一接1个电阻在 DQ 和 VDD 之间。  
-![alt text](docs/image3.png)
+![alt text](docs/image3.png)  
+
+我这里使用的 ESP32-C3-DevKitM-1  
+![alt text](docs/image7.png)
 
 ## 配置信息
 
